@@ -86,7 +86,7 @@ Cursor、Cherry Studio、WorkBuddy 等支持远程 MCP 的客户端：
 
 **要登录平台账号吗？** 不用。数据是公开内容，okdata 在服务端获取，你的账号完全不参与。
 
-**怎么收费？** 每个接口单独定价，表里写的就是一次调用的价格；按条计费的接口按实际返回条数算。新账号送 $0.1 试用额度，之后 $10 起充，余额不过期，没有订阅。价格页：https://okdata.online/zh/pricing/?src=gh-xiaohongshu-api ，计费说明：https://okdata.online/zh/docs/billing/?src=gh-xiaohongshu-api
+**怎么收费？** 每个接口单独定价，表里写的就是一次调用的价格；按条计费的接口按实际返回条数算。新账号送试用额度，充值余额不过期，没有订阅。价格页：https://okdata.online/zh/pricing/?src=gh-xiaohongshu-api ，计费说明：https://okdata.online/zh/docs/billing/?src=gh-xiaohongshu-api
 
 **和官方开放平台有什么区别？** 官方开放平台只能读授权给你的账号自己的数据，而且要企业资质和审核；这里是平台上任何人都能看到的公开数据，比如搜索结果、别人的笔记或视频、评论、热榜。
 
