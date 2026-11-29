@@ -1,10 +1,10 @@
-# 小红书数据接口（Xiaohongshu / RedNote API）：笔记、评论、博主、热点、蒲公英
+# 小红书数据 API · 小红书数据采集（Xiaohongshu / RedNote API）：笔记、评论、博主、热点、蒲公英
 
-**小红书数据 API · 小红书笔记搜索 · 小红书评论采集 · 小红书博主数据 · 小红书热点 · 蒲公英达人报价。**
+**小红书数据采集 · 小红书 API 接口 · 小红书笔记搜索 · 小红书评论采集 · 小红书博主数据 · 小红书热点 · 蒲公英达人报价。**
 
 这个仓库是 [okdata](https://okdata.online/zh/?src=gh-xiaohongshu-api) 的小红书接口示例：30 个接口在线可用，一个 API Key 调用，按次计费（$0.02 起），不用订阅。不用登录平台账号，不用 Cookie，不开浏览器，所以也不存在账号被风控的问题。
 
-[免费注册拿 Key（送 $0.1 试用额度）](https://okdata.online/zh/signup/?src=gh-xiaohongshu-api) · [全部接口文档](https://okdata.online/zh/apis/?src=gh-xiaohongshu-api) · [接入 AI（MCP）](https://okdata.online/zh/mcp/?src=gh-xiaohongshu-api)
+[免费注册拿 Key（送试用额度）](https://okdata.online/zh/signup/?src=gh-xiaohongshu-api) · [全部接口文档](https://okdata.online/zh/apis/?src=gh-xiaohongshu-api) · [接入 AI（MCP）](https://okdata.online/zh/mcp/?src=gh-xiaohongshu-api)
 
 ## 接口清单
 
