@@ -9,7 +9,7 @@ import os
 import urllib.parse
 import urllib.request
 
-URL = "https://api.okdata.online/v1/xiaohongshu/notes/search"
+URL = "https://api.okdata.online/v1/xiaohongshu/search/notes"
 PARAMS = {"query": "防晒霜 推荐"}
 
 
