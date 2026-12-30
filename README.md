@@ -2,9 +2,9 @@
 
 **小红书数据采集 · 小红书 API 接口 · 小红书笔记搜索 · 小红书评论采集 · 小红书博主数据 · 小红书热点 · 蒲公英达人报价。**
 
-这个仓库是 [okdata](https://okdata.online/zh/?src=gh-xiaohongshu-api) 的小红书接口示例：43 个接口在线可用，一个 API Key 调用，按次计费（$0.016 起），不用订阅。不用登录平台账号，不用 Cookie，不开浏览器，所以也不存在账号被风控的问题。
+这个仓库是 [okdata](https://okdata.online/zh/?src=gh-xiaohongshu-api) 的小红书接口示例：45 个接口在线可用，一个 API Key 调用，按次计费（$0.012 起），不用订阅。不用登录平台账号，不用 Cookie，不开浏览器，所以也不存在账号被风控的问题。
 
-[免费注册拿 Key（新 key 自带 $0.20 试用额度）](https://okdata.online/zh/signup/?src=gh-xiaohongshu-api) · [全部接口文档](https://okdata.online/zh/apis/?src=gh-xiaohongshu-api) · [接入 AI（MCP）](https://okdata.online/zh/mcp/?src=gh-xiaohongshu-api)
+[免费注册拿 Key（新注册的账户一般自带 $0.20 试用额度）](https://okdata.online/zh/signup/?src=gh-xiaohongshu-api) · [全部接口文档](https://okdata.online/zh/apis/?src=gh-xiaohongshu-api) · [接入 AI（MCP）](https://okdata.online/zh/mcp/?src=gh-xiaohongshu-api)
 
 ## 接口清单
 
@@ -12,14 +12,14 @@
 |---|---|---|---|
 | [小红书笔记搜索](https://okdata.online/zh/apis/xiaohongshu/notes/search/?src=gh-xiaohongshu-api) | 按关键词搜笔记，可按最新或最热，带图片和作者。 | $0.045 / 次 | `GET /v1/xiaohongshu/search/notes` |
 | [小红书笔记详情](https://okdata.online/zh/apis/xiaohongshu/notes/get/?src=gh-xiaohongshu-api) | 一篇笔记的全文、全部图片（视频笔记只给封面，不含视频文件链接）、点赞、收藏和评论数。 | $0.045 / 次 | `GET /v1/xiaohongshu/get/note` |
-| [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/?src=gh-xiaohongshu-api) | 笔记下的评论，带点赞和回复数。 | $0.045 / 次 | `GET /v1/xiaohongshu/list/note_comments` |
+| [小红书笔记评论](https://okdata.online/zh/apis/xiaohongshu/notes/comments/list/?src=gh-xiaohongshu-api) | 笔记下的评论，带点赞和回复数。 | $0.06 / 次 | `GET /v1/xiaohongshu/list/note_comments` |
 | [小红书博主信息](https://okdata.online/zh/apis/xiaohongshu/users/get/?src=gh-xiaohongshu-api) | 博主的粉丝、获赞与收藏、笔记数和简介。 | $0.022 / 次 | `GET /v1/xiaohongshu/get/user` |
 | [小红书博主笔记列表](https://okdata.online/zh/apis/xiaohongshu/users/notes/list/?src=gh-xiaohongshu-api) | 博主发布的笔记，从新到旧。 | $0.035 / 次 | `GET /v1/xiaohongshu/list/user_notes` |
 | [小红书热点话题](https://okdata.online/zh/apis/xiaohongshu/trends/list/?src=gh-xiaohongshu-api) | 小红书当前推荐给创作者的热点话题，带热度。 | $0.035 / 次 | `GET /v1/xiaohongshu/list/trends` |
 | [小红书蒲公英达人搜索](https://okdata.online/zh/apis/xiaohongshu/pgy/creators/search/?src=gh-xiaohongshu-api) | 在小红书官方达人广场「蒲公英」按笔记内容或昵称找达人，可按粉丝数和笔记类型筛选，按粉丝、互动、阅读或报价排序。返回粉丝数、日常笔记阅读和互动中位数、内容类目，以及图文和视频笔记报价（元）。 | $0.045 / 次 | `GET /v1/xiaohongshu/search/pgy_creators` |
-| [小红书蒲公英达人详情](https://okdata.online/zh/apis/xiaohongshu/pgy/creators/get/?src=gh-xiaohongshu-api) | 达人在蒲公英上的资料：粉丝数、获赞与收藏、阅读和互动中位数、内容和特色标签，以及图文和视频笔记的报价（元）和是否开放接单。 | $0.045 / 次 | `GET /v1/xiaohongshu/get/pgy_creator` |
-| [小红书商城商品搜索](https://okdata.online/zh/apis/xiaohongshu/shop/products/search/?src=gh-xiaohongshu-api) | 按关键词搜小红书商城商品：标题、现价和原价（元）、图片和店铺。销量不以数字显示。 | $0.022 / 次 | `GET /v1/xiaohongshu/search/shop_products` |
-| [小红书商城商品评价](https://okdata.online/zh/apis/xiaohongshu/shop/products/reviews/list/?src=gh-xiaohongshu-api) | 小红书商城商品买家评价的第一页：星级、内容、购买的款式、晒图和点赞数。App 不提供后续页。 | $0.022 / 次 | `GET /v1/xiaohongshu/list/shop_product_reviews` |
+| [小红书蒲公英达人详情](https://okdata.online/zh/apis/xiaohongshu/pgy/creators/get/?src=gh-xiaohongshu-api) | 达人在蒲公英上的资料：粉丝数、获赞与收藏、阅读和互动中位数、内容和特色标签、笔记和直播的签约机构（ext.agency、ext.live_agency，个人博主为 null），以及图文和视频笔记的报价（元）和是否开放接单。 | $0.045 / 次 | `GET /v1/xiaohongshu/get/pgy_creator` |
+| [小红书商城商品搜索](https://okdata.online/zh/apis/xiaohongshu/shop/products/search/?src=gh-xiaohongshu-api) | 按关键词搜小红书商城商品，每页最多 20 件：标题、现价和原价（元）、图片、已售件数和店铺。部分页面没有已售件数。某页不满 20 件不代表到底。 | $0.022 / 次 | `GET /v1/xiaohongshu/search/shop_products` |
+| [小红书商城商品评价](https://okdata.online/zh/apis/xiaohongshu/shop/products/reviews/list/?src=gh-xiaohongshu-api) | 小红书商城商品的买家评价，每页最多 20 条：星级、内容、购买的款式、晒图、点赞数和发布日期；ext 里有买家给服务和物流的评分以及评价标签（有则给出）。部分情况只有第一页。 | $0.022 / 次 | `GET /v1/xiaohongshu/list/shop_product_reviews` |
 | [小红书图片搜索](https://okdata.online/zh/apis/xiaohongshu/images/search/?src=gh-xiaohongshu-api) | 按关键词搜图片，每条是一张图片和它所在的笔记：原图、笔记标题、正文、作者、点赞、评论和收藏。这里没有分享数，笔记详情里有。 | $0.022 / 次 | `GET /v1/xiaohongshu/search/images` |
 | [小红书评论回复](https://okdata.online/zh/apis/xiaohongshu/comments/replies/list/?src=gh-xiaohongshu-api) | 按一级评论 ID 和所在笔记 ID 取评论下的回复：内容、回复者、点赞和发布时间。评论不存在时和没有回复一样，返回空结果。 | $0.035 / 次 | `GET /v1/xiaohongshu/list/comment_replies` |
 | [小红书话题笔记](https://okdata.online/zh/apis/xiaohongshu/topics/notes/list/?src=gh-xiaohongshu-api) | 话题（标签）页下最热的笔记，一次约 10 篇：标题、正文、作者、点赞、评论、收藏、分享、图片和话题标签。 | $0.035 / 次 | `GET /v1/xiaohongshu/list/topic_notes` |
@@ -53,6 +53,8 @@
 | [小红书创作灵感](https://okdata.online/zh/apis/xiaohongshu/inspirations/list/?src=gh-xiaohongshu-api) | 小红书创作中心的「创作灵感」：推荐给创作者的话题和视频、图文模板，每页 30 个：ID、名称和参与笔记数（metrics.posts）；ext 里有类型（topic 话题、video_template 视频模板或 image_template 图文模板）和配图。 | $0.022 / 次 | `GET /v1/xiaohongshu/list/inspirations` |
 | [小红书商城相关商品](https://okdata.online/zh/apis/xiaohongshu/shop/products/related/?src=gh-xiaohongshu-api) | 按商品 ID（与 xiaohongshu.get.shop_product 相同）取小红书商城在这件商品旁推荐的相关商品，每页 20 件：商品 ID、链接、标题、价格（元）、图片和店铺 ID；ext 里有卡片上显示的全店销量（全店已售…）。 | $0.022 / 次 | `GET /v1/xiaohongshu/related/shop_products` |
 | [小红书商城商品评价概览](https://okdata.online/zh/apis/xiaohongshu/shop/products/review_summary/get/?src=gh-xiaohongshu-api) | 小红书商城商品的评价汇总：评价总数、商城展示的评分、各星级的评价数、好评数、差评数和带图评价数、回头客评价数（在 ext），以及概括评价的标签。好评、差评这几类的数量以商城展示为准，这次没展示的为 null。没有评价的商品，或 ID 对不上任何商品时，评价数为 0。 | $0.022 / 次 | `GET /v1/xiaohongshu/get/shop_product_review_summary` |
+| [小红书蒲公英笔记组件](https://okdata.online/zh/apis/xiaohongshu/pgy/notes/components/get/?src=gh-xiaohongshu-api) | 按笔记 ID 取品牌通过蒲公英挂在一篇小红书笔记上的组件：正文里的搜索词组件、评论区顶部的组件卡和笔记底部的组件（大多数笔记没有），每个返回类型、名称、搜索词、文案、按钮、App 内跳转链接和品牌账号。笔记没有某个组件时那一项为 null，一个组件都没有时三项都是 null。组件的点击率档位用 xiaohongshu.get.pgy_note（component_clicks）。 | $0.045 / 次 | `GET /v1/xiaohongshu/get/pgy_note_components` |
+| [小红书热搜榜（热搜）](https://okdata.online/zh/apis/xiaohongshu/hot_searches/list/?src=gh-xiaohongshu-api) | 小红书当前的热搜榜：通常 20 个搜索词，按排名一次返回，每条带小红书显示的热度和搜索结果页链接，榜上给了标（热、新）的在 ext.label。小红书只显示约数（如 920.8w）时，heat 是换算成的整数（9,208,000），ext.heat_estimated 为 true；ext.read_at 是读取榜单的时间，最多比这次调用早约 1 小时。这些是搜索词，不是笔记：某个词下的笔记用 xiaohongshu.search.notes。小红书推荐给创作者的热点话题是另一张榜，用 xiaohongshu.list.trends。 | $0.012 / 次 | `GET /v1/xiaohongshu/list/hot_searches` |
 
 ## 快速开始
 
@@ -99,7 +101,7 @@ Cursor、Cherry Studio、WorkBuddy 等支持远程 MCP 的客户端：
 
 **要登录平台账号吗？** 不用。数据是公开内容，okdata 在服务端获取，你的账号完全不参与。
 
-**怎么收费？** 每个接口单独定价，表里写的就是一次调用的价格；按条计费的接口按实际返回条数算。新 key 自带 $0.20 试用额度，没有订阅。价格页：https://okdata.online/zh/pricing/?src=gh-xiaohongshu-api ，计费说明：https://okdata.online/zh/docs/billing/?src=gh-xiaohongshu-api
+**怎么收费？** 每个接口单独定价，表里写的就是一次调用的价格；按条计费的接口按实际返回条数算。新注册的账户一般自带 $0.20 试用额度，没有订阅。价格页：https://okdata.online/zh/pricing/?src=gh-xiaohongshu-api ，计费说明：https://okdata.online/zh/docs/billing/?src=gh-xiaohongshu-api
 
 **和官方开放平台有什么区别？** 官方开放平台只能读授权给你的账号自己的数据，而且要企业资质和审核；这里是平台上任何人都能看到的公开数据，比如搜索结果、别人的笔记或视频、评论、热榜。
 
@@ -109,7 +111,7 @@ Cursor、Cherry Studio、WorkBuddy 等支持远程 MCP 的客户端：
 
 ## English
 
-Examples for the okdata Xiaohongshu (RedNote) API: 43 live endpoints behind one API key, pay per call from $0.016, no platform login or cookies. Sign up at https://okdata.online/signup/?src=gh-xiaohongshu-api, docs at https://okdata.online/apis/?src=gh-xiaohongshu-api, MCP at https://okdata.online/mcp/?src=gh-xiaohongshu-api.
+Examples for the okdata Xiaohongshu (RedNote) API: 45 live endpoints behind one API key, pay per call from $0.012, no platform login or cookies. Sign up at https://okdata.online/signup/?src=gh-xiaohongshu-api, docs at https://okdata.online/apis/?src=gh-xiaohongshu-api, MCP at https://okdata.online/mcp/?src=gh-xiaohongshu-api.
 
 ## License
 
